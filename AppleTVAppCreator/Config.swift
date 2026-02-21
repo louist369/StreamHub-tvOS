@@ -1,0 +1,5 @@
+import Foundation
+
+enum Config {
+    static let EXPO_PUBLIC_TMDB_ACCESS_TOKEN: String = "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkNWUwNTljOTY3MmQ1Zjc4MDIwYmI5OTcwNGZjZTk5OSIsIm5iZiI6MTc3MTcwOTkwMi4xNiwic3ViIjoiNjk5YTI1Y2U5YzhiY2ExNjEzODBlN2E3Iiwic2NvcGVzIjpbImFwaV9yZWFkIl0sInZlcnNpb24iOjF9.esRg0aydIwvyLZap0WSV7PEtDBDpMwAnaoZNxSgo-TA"
+}
